@@ -1,0 +1,58 @@
+{
+  "title": "The Morning Build for November 30, 2026: VLM Weight-Space Backdoors, AI Shopping Agents, and Privacy-First LLMs",
+  "intro": "Today’s briefs cover concrete risks and deployments: a new arXiv paper shows weight-space programming can inject one-shot backdoors into vision-language models; Stripe data measures AI shopping-agent spending spikes and platform friction; OpenAI tools are used by amateurs to surface exoplanet candidates; Greater Zurich’s robotics cluster advances physical AI and commercial rollouts; and Belfort Labs publishes a homomorphic-encryption LLM research preview and a time-limited demo.",
+  "meta_description": "TrojanMaxxing shows weight-space VLM backdoors; Stripe logs $10k+ AI agent purchases; amateurs use OpenAI Codex for exoplanet candidates; Belfort demos homomorphic LLM.",
+  "stories": [
+    {
+      "headline": "arXiv paper TrojanMaxxing shows one-shot VLM backdoors via weight-space programming",
+      "what_happened": "A November 20, 2026 arXiv preprint demonstrates TrojanMaxxing, which uses weight-space programming driven by Claude Opus 5.5 and Mythos 5.2 agents to edit VLM weights and co-design imperceptible visual triggers, achieving attack success rates of 93%–100% on content-moderation tasks and 78%–100% on OCR while preserving clean accuracy.",
+      "why_it_matters": "The paper documents a training-free backdoor method that edits model weights directly using LLM agents rather than gradient-based optimization, producing high success rates on evaluation datasets and therefore exposing a new attack surface for deployed VLMs.",
+      "outlook": "arXiv submission date, November 20, 2026, is the current public milestone; the community will be able to track any preprint updates, code releases, or follow-on replications posted to the arXiv entry.",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.27425"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Stripe data shows Black Friday AI-shopping agents spiked transactions, including purchases over $10,000",
+      "what_happened": "Stripe and Link data cited by The Decoder report Black Friday transaction volume for AI shopping agents rose 36% from the previous record, spending nearly doubled from the prior Friday (up 95%), purchases rose 71%, and user count grew 49%; purchases ranged from $1 to more than $10,000 and one-third of shoppers used an AI agent for the first time.",
+      "why_it_matters": "Those metrics indicate meaningful usage growth and higher-value transactions for agent-driven commerce, while platform responses vary: Amazon blocked Meta’s Muse and sued Perplexity over unauthorized purchases, and Google unveiled the Universal Commerce Protocol for agent e-commerce.",
+      "outlook": "The ongoing negotiations between Meta and Amazon over Muse’s return are the immediate platform milestone to watch, as they will affect whether a major shopping agent is permitted to transact on Amazon again.",
+      "source_urls": [
+        "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Amateurs used OpenAI Codex and GPT-6.2 Astra to flag possible exoplanets from Kepler and TESS archives",
+      "what_happened": "Two amateur astronomers used OpenAI tools: one used Codex to scan about 100,000 Kepler stars and reported two standout signals that a SETI researcher independently found; the other used GPT-6.2 Astra to filter 49 candidates from roughly 19 million TESS-era stars and forwarded one strong candidate to TESS researchers for further review.",
+      "why_it_matters": "The cases show end-to-end agent pipelines can generate viable scientific candidates by combining literature review, code generation, and large-scale light-curve scanning, but expert verification remains necessary because instrument effects and binary stars can mimic transits.",
+      "outlook": "Follow-up observations and vetting by TESS and SETI researchers, which the sources say can take months or years, are the concrete next milestones that will confirm whether any of these flagged signals are true exoplanets.",
+      "source_urls": [
+        "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Greater Zurich region positions itself as a physical-AI lab linking universities, precision workshops, and industrial tests",
+      "what_happened": "MIT Technology Review reports Greater Zurich connects university groups (for example, University of Zurich and ETH Zurich robotics labs), precision engineering firms, and test sites across ten cantons; the region hosts major labs from Google, Disney Research, NVIDIA, DeepMind, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI, and local startups have raised $1.1 billion since 2020.",
+      "why_it_matters": "The tightly coupled research-to-factory loop and regional concentration of robotics talent and suppliers support faster transfer from algorithms to repeatable hardware and field tests, which matters for teams building embodied systems that require integrated hardware engineering and real-world validation.",
+      "outlook": "Hexagon Robotics’ commitment to deploy at least 1,000 AEON humanoids in BMW and Schaeffler factories by 2032 is the stated commercial milestone that will show Greater Zurich spinouts moving into large-scale industrial service deployments.",
+      "source_urls": [
+        "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+      ],
+      "topic_tag": "startups"
+    },
+    {
+      "headline": "Belfort Labs publishes Bel-0 research preview, a prototype LLM using fully homomorphic encryption with a three-day demo",
+      "what_happened": "Wired reports Belfort Labs released a research preview of Bel-0, an LLM prototype that uses fully homomorphic encryption to compute over encrypted queries; the public demo is available online for three days, but the demo currently uses a single server-side key and the model runs about 70 times slower and costs more than 600 times as much to run than an unencrypted equivalent.",
+      "why_it_matters": "Bel-0 demonstrates a concrete path to end-to-end encrypted cloud LLMs with stronger cryptographic guarantees than TEEs or zero-data-retention offerings, but today it is far slower, smaller (about 8 billion parameters), and less capable than modern unencrypted models, limiting practical adoption.",
+      "outlook": "Belfort’s stated engineering target for optimization is 2029, when the company aims to have a cloud-based, fully homomorphic encrypted model that outperforms locally hosted alternatives on efficiency while preserving its privacy guarantees.",
+      "source_urls": [
+        "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+      ],
+      "topic_tag": "ai"
+    }
+  ],
+  "narration_script": "TrojanMaxxing is an arXiv preprint submitted November 20, 2026, that demonstrates a training-free method to backdoor vision-language models. The authors used Claude Opus 5.5 and Mythos 5.2 agents to inspect and edit model weights and to design imperceptible visual triggers. Their reported attack success rates are 93%–100% on content-moderation tasks and 78%–100% on OCR while preserving clean accuracy. The paper establishes a new weight-space attack vector; the arXiv entry and any subsequent code or preprint updates are the immediate public checkpoints. Stripe and Link data reported by The Decoder show Black Friday as the busiest day yet for AI shopping agents: transaction volume rose 36% from the previous record, spending nearly doubled from the prior Friday, purchases rose 71%, and user counts grew 49%, with individual purchases ranging from one dollar to more than ten thousand dollars. Platform friction is already visible: Amazon blocked Meta’s Muse and sued Perplexity, and Meta and Amazon are negotiating Muse’s return, a negotiation that will determine whether that agent can transact on Amazon again. Two amateur astronomers used OpenAI tools to flag exoplanet candidates in archival NASA data. One used Codex to scan about 100,000 Kepler stars and found two signals later seen by a SETI researcher; another used GPT-6.2 Astra to filter 49 candidates from roughly 19 million stars and forwarded a strong candidate to TESS researchers. The sources note that follow-up observations, which can take months or years, are required to confirm planets because instrument effects and binaries can mimic transits. MIT Technology Review’s piece on Greater Zurich documents a tightly coupled robotics cluster that moves ideas from university labs through precision workshops to field tests across ten cantons, hosting global labs and local startups that have raised $1.1 billion since 2020. The region’s industrial partners and test zones underpin deployments; Hexagon Robotics’ plan to place at least 1,000 AEON humanoids in factories by 2032 is the commercial milestone to watch. Finally, Wired covers Belfort Labs’ Bel-0, a research-preview LLM that runs on fully homomorphic encryption and is available as a public demo for three days. The prototype is currently about 8 billion parameters, roughly 70 times slower, and costs more than 600 times as much to run than an unencrypted model; Belfort says it aims to materially optimize the stack and match or beat local alternatives on efficiency by 2029. Each story points to different engineering trade-offs: novel attack techniques for VLMs, platform policy and commerce risk from shopping agents, agent-driven scientific triage that still requires expert follow-up, regional advantages for physical-AI development, and an early but expensive path to cryptographically strong privacy for cloud LLMs."
+}
