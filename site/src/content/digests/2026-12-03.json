@@ -1,0 +1,61 @@
+{
+  "title": "The Morning Build for December 3, 2026: OpenAI Dots, Gemini 4 Live, CellGemma, and Nvidia’s Orbital Racks",
+  "intro": "Today’s stories center on where AI is moving from desktop to operational contexts: OpenAI expanded ChatGPT Plus with persistent, plugin-enabled Dots agents; Google pushed real-time audio and live-translate models into apps and devices; DeepMind released an open cell-response model for drug prediction; Nvidia detailed a space-qualified Kyber Galaxy rack to launch with SpaceX; and Google updated Search Console to report AI-driven traffic.",
+  "meta_description": "OpenAI adds Dots agents to ChatGPT Plus; Google ships Gemini 4 Live and Translate; DeepMind open-sources CellGemma; Nvidia’s Kyber Galaxy targets a 2027 SpaceX launch.",
+  "stories": [
+    {
+      "headline": "OpenAI adds Dots agent to ChatGPT Plus, mobile UI, and business tiers",
+      "what_happened": "OpenAI rolled out its Dots agent to ChatGPT Plus subscribers and expanded availability to the EEA, U.K., and Switzerland; Dots use a virtual computer, remember prior ChatGPT and Codex context, and can access more than 10,000 plug-ins including Slack, Google Drive, Gmail, Figma, and 1Password. OpenAI added an activity view to monitor and stop ongoing Dots tasks, enabled password-manager sign-ins, and is bringing mobile UI changes with a Dots tab and pinning. Dots are also being rolled into business and premium plans and remain text-limited to some U.S., Canada, and Mexico Pro users.",
+      "why_it_matters": "Engineers and integrators get an agent platform that can execute authenticated workflows across many third-party services and surface live task state in the UI, changing how automation and long-running tasks are composed inside ChatGPT. The 1Password and Wallet integrations mean agents can perform signed-in and paid actions on behalf of users rather than only suggesting steps.",
+      "outlook": "OpenAI said Dots will soon have their own email addresses so they can manage schedules, read forwarded messages, and join meetings; expect that capability and the broader business/premium rollouts as the next concrete expansion from OpenAI.",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Google launches Gemini 4 Live and Gemini 4 Live Translate with subsecond responses and Dec. 10 device plans",
+      "what_happened": "Google released Gemini 4 Live, which produces a short first response in 0.39 seconds and supports adjustable reasoning levels and a proactive video feature; Gemini 4 Live scored 79.6 percent on Tau-Voice 2.0 in Artificial Analysis results reported by Google. Gemini 4 Live Translate halves startup time to under two seconds for live translation across 70+ languages per Google tests. Both models are available via the Gemini app and Gemini Live API, and will reach Google Meet and Google AI glasses; Google said AI glasses support starts December 10 with live translation launching first in the U.S. and South Korea. Developers can access the models and 2,000+ voices through Google AI Studio.",
+      "why_it_matters": "Real-time audio models with subsecond initial responses and lower startup latency change design trade-offs for voice-first workflows, proactive video triggers, and hands-free developer tools; existing API and Studio access gives engineers immediate endpoints to integrate low-latency voice and translation into apps and devices.",
+      "outlook": "Gemini 4 Live and Gemini 4 Live Translate will be available on Google's AI glasses starting December 10, 2026, with live translation first active in the U.S. and South Korea.",
+      "source_urls": [
+        "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "DeepMind open-sources CellGemma, a compact model for predicting cell responses to drugs and edits",
+      "what_happened": "DeepMind published CellGemma, an open model that maps nearly 20,000 human genes to predict cellular responses to drugs, cytokines, and CRISPR edits. The model encodes a cell as an ordered sequence of active genes, predicts only activity deviations, was trained on over 564 million cell states, runs on a single GPU, and is one-sixth the size of DeepMind's prior 27B cell-analysis model. In more than one million simulations CellGemma identified drugs that increased GPNMB on thyroid cancer cells and enabled CAR-T killing in lab experiments. CellGemma is released under Apache 2.0 on Hugging Face, Google Colab, and Google AI Studio.",
+      "why_it_matters": "Engineers and computational biologists get an open, single-GPU model for in silico pretests that can narrow lab experiments and produce actionable hypotheses; the Apache 2.0 license and hosting on Hugging Face and Google AI Studio make checkpoints and runtime environments directly accessible for integration and reproducibility work.",
+      "outlook": "CellGemma is available now under the Apache 2.0 license on Hugging Face, Google Colab, and Google AI Studio, which are the immediate points for engineers to access model artifacts and run reproductions.",
+      "source_urls": [
+        "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Nvidia unveils Kyber Galaxy, a space-qualified Kyber rack to launch with SpaceX next year",
+      "what_happened": "Nvidia revealed Kyber Galaxy, a one-third-size, space-qualified variant of its Vera Rubin NVL72 rack holding 72 Rubin GPUs and 32 Vera CPUs with NVLink and NVSwitch interconnects, designed for launch economics and integration with SpaceX. Kyber Galaxy is part of Nvidia's Space Computing Platform, including NeMo and CUDA-X extensions for geospatial AI. Nvidia said Kyber Galaxy is expected to launch into orbit next year on SpaceX and will be used on SpaceX's solar-powered Starmind satellites.",
+      "why_it_matters": "Space-qualified dense GPU racks and a CUDA-based platform create a reference architecture for moving inference and satellite-data processing into orbit, shifting deployment constraints for geospatial and latency-tolerant workloads and exposing new engineering trade-offs for thermal, power, and launch economics.",
+      "outlook": "Nvidia expects Kyber Galaxy to launch into orbit with SpaceX in 2027, making that launch the first concrete test of its space-qualified rack and Space Computing Platform.",
+      "source_urls": [
+        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/"
+      ],
+      "topic_tag": "chips"
+    },
+    {
+      "headline": "Google Search Console adds AI Overviews, AI Mode metrics, and brand property groups",
+      "what_happened": "Google added four features to Search Console that surface clicks and average click-through rates for AI Overviews and AI Mode and in Discover; a new Insights card groups similar AI search queries and reports a site's share of links across five tiers, with query groups rolling out gradually to select websites worldwide. Verified YouTube, Instagram, TikTok, and X channels receive AI performance reports. New property groups automatically bundle related sites and channels so brands can review Search, Discover, and News traffic alongside AI performance.",
+      "why_it_matters": "Publishers and site engineers now have first-party metrics tying AI-driven Search features to clicks, impressions, and CTR, enabling measurement of AI answer visibility and referral traffic across web and social properties rather than relying on third-party estimates.",
+      "outlook": "Google is rolling the new query grouping features gradually to select websites and channels worldwide, making that phased rollout the next milestone for when broader properties will see AI query group data in Search Console.",
+      "source_urls": [
+        "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/"
+      ],
+      "topic_tag": "dev-tools"
+    }
+  ],
+  "narration_script": "OpenAI expanded Dots agents beyond the September preview, adding them to ChatGPT Plus and widening availability to the EEA, the U.K., and Switzerland. Dots run on a virtual computer, use prior ChatGPT and Codex context, and can access more than 10,000 plug-ins including Slack, Google Drive, Gmail, Figma, and 1Password. OpenAI added an activity view to monitor and stop tasks, enabled password-manager sign-ins and Wallet purchases for U.S. Plus users, and said Dots are rolling into business and premium plans. OpenAI also plans to give Dots their own email addresses soon so they can manage schedules, read forwarded messages, and join meetings. Google released two real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. Gemini 4 Live returns a short first response in 0.39 seconds, supports adjustable reasoning levels and a proactive video feature, and scored 79.6 percent on the Tau-Voice 2.0 measure reported by Google. Gemini 4 Live Translate cuts startup time to under two seconds across more than 70 languages, according to Google’s internal tests. Both models are available in the Gemini app and via Google AI Studio and the Gemini Live API, and Google said they will appear on its AI glasses starting December 10, with live translation launching first in the U.S. and South Korea. DeepMind published CellGemma, an open model that represents a cell as an ordered sequence of nearly 20,000 active genes and predicts only deviations after drugs, cytokines, or CRISPR edits. Trained on more than 564 million cell states, CellGemma runs on a single GPU and is one-sixth the size of DeepMind’s previous 27 billion parameter cell model. In over one million simulations it identified drugs that raised GPNMB on thyroid cancer cells and enabled CAR-T killing in lab tests. CellGemma is released under Apache 2.0 on Hugging Face, Google Colab, and Google AI Studio. Nvidia announced Kyber Galaxy, a space-qualified, one-third-size variant of its Vera Rubin rack that holds 72 Rubin GPUs and 32 Vera CPUs with NVLink and NVSwitch. Kyber Galaxy and Nvidia’s Space Computing Platform are designed for orbital inference and geospatial processing and Nvidia expects the system to launch into orbit with SpaceX in 2027. Finally, Google updated Search Console to expose clicks and average click-through rates for AI Overviews and AI Mode and added an Insights card that groups similar AI queries and reports a site's share of links across five tiers. The query grouping features are rolling out gradually to select websites and channels worldwide, and verified social and video channels now get AI performance reports alongside web properties."
+}
