@@ -1,0 +1,61 @@
+{
+  "title": "The Morning Build for December 4, 2026: Huang in the Senate, Claude On-Prem, and Post-Quantum in 2027",
+  "intro": "Today’s stories center on infrastructure and trust: Nvidia’s CEO faced aggressive Senate questioning over chip diversion and personal ties; AWS and Anthropic announced Claude for on-premises via AI Factories and Bedrock; Qwen published a production-ready Qwen4 model on Hugging Face; Cloudflare moved its full post-quantum rollout up to 2027; and Google released MedGemma 2 for offline clinical use under Apache 2.0 with a health addendum.",
+  "meta_description": "Nvidia’s Senate grilling, Claude on-prem via AWS AI Factories, Qwen4 model release, Cloudflare moves full post-quantum to 2027, and Google’s MedGemma 2 availability.",
+  "stories": [
+    {
+      "headline": "Senate Banking Committee sharply questions Nvidia CEO Jensen Huang over chip diversion, Trump ties, and personal relationship",
+      "what_happened": "Senators from both parties spent three hours pressing Jensen Huang on alleged chip diversion to China, whether Nvidia adequately vetted downstream customers, and his undisclosed relationship with former Megaspeed CEO Alice Huang; the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not appear on December 17. The hearing followed an earlier near: 12-hour House appearance this week.",
+      "why_it_matters": "Engineers and operators should expect heightened regulatory scrutiny of supply-chain controls, inventory tracking, and export-compliance processes tied to AI accelerators; Nvidia said it will strengthen controls, add compliance and intelligence roles, create a board oversight committee, and deploy Fleet Intelligence to track chips.",
+      "outlook": "December 17, 2026, is the next public milestone when the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not appear.",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      ],
+      "topic_tag": "big-tech"
+    },
+    {
+      "headline": "AWS and Anthropic will let enterprises run Claude on-premises via AI Factories and Bedrock",
+      "what_happened": "At AWS re:Invent, AWS and Anthropic announced Claude will be available to run in customer data centers through AWS AI Factories and via Bedrock, plus a Claude Managed Agents for Bedrock offering; these on-prem systems use Nitro v7 to isolate workloads and prevent AWS or Anthropic from accessing prompts, outputs, or uploads.",
+      "why_it_matters": "Enterprises requiring physical control over data can now deploy a proprietary Claude model inside their own data centers while retaining AWS-managed infrastructure and Nitro v7 isolation; this alters procurement options where closed models previously could not be placed on customer premises.",
+      "outlook": "Claude availability via AWS AI Factories and Bedrock announced at re:Invent is the operational milestone enabling on-prem deployment and the immediate point when enterprises can engage AWS for on-prem Claude installs.",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      ],
+      "topic_tag": "big-tech"
+    },
+    {
+      "headline": "Qwen releases Qwen4-35B-A3B on Hugging Face with native 1,048,576-token context and deployment guides",
+      "what_happened": "Qwen/Qwen4-35B-A3B, a 35B-parameter Qwen4-series model with a native 1,048,576-token context window and architecture tuned for long-horizon agentic tasks, is published on Hugging Face with step-by-step usage, HF Jobs examples, and compatibility notes for Transformers, vLLM, SGLang, and Docker-based serving.",
+      "why_it_matters": "Developers and SREs get a production-ready, open-model artifact that includes instructions for fine-tuning, batch inference, quantization to 4-bit, and serving with vLLM or SGLang, lowering the engineering friction for local and managed deployments of a long-context multimodal model.",
+      "outlook": "Using HF Jobs to quantize Qwen/Qwen4-35B-A3B to 4-bit and publish the quantized repo is the immediate integration milestone the model’s repo and documentation highlight.",
+      "source_urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "topic_tag": "dev-tools"
+    },
+    {
+      "headline": "Cloudflare accelerates Project Quantum Leap, targeting full post-quantum deployment in 2027",
+      "what_happened": "Cloudflare announced it will complete migration of all systems that depend on RSA or elliptic curve cryptography to post-quantum cryptography in 2027, moving its previous 2029 target forward after recent AI-related cryptographic risk analysis and a joint US government security statement; Cloudflare plans to issue post-quantum Merkle Tree Certificates in Q1 2027 and support post-quantum JWTs, TLS, and SSH by Q2 2027.",
+      "why_it_matters": "Engineers running production services and PKI need to plan for post-quantum key agreement and certificate support in 2027, and Cloudflare will mandate post-quantum cryptography for critical vendors, change origin and tunnel behaviors, and offer post-quantum protections for visitor-to-Cloudflare connections now.",
+      "outlook": "Q1 2027, when Cloudflare expects to be ready to issue post-quantum Merkle Tree Certificates for the WebPKI, is the next concrete milestone in the rollout.",
+      "source_urls": [
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://tailscale.com/blog/pqc-key-exchange"
+      ],
+      "topic_tag": "policy"
+    },
+    {
+      "headline": "Google releases MedGemma 2, two MedGemma variants for local and server clinical use under Apache 2.0 with health terms",
+      "what_happened": "Google published MedGemma 2 built on Gemma 4 with two versions: MedGemma 2 26B (server/local, 4B activated per query) and MedGemma 2 E4B (runs offline on phones and laptops); both outperform Gemma 4 on four medical benchmarks and are available under Apache 2.0 source licensing plus Google's Health AI Developer Foundations terms of use on Hugging Face, Ollama, and Google Cloud.",
+      "why_it_matters": "Teams building clinical tools can run a Google-origin medical model offline on-device or locally while retaining modifiable Apache 2.0 source code, but developers remain responsible for obtaining regulatory approvals and compliance under the Health AI Developer Foundations terms.",
+      "outlook": "Immediate availability of MedGemma 2 on Hugging Face, Ollama, and Google Cloud is the deployment milestone enabling testing and integration under the stated license and health terms.",
+      "source_urls": [
+        "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+      ],
+      "topic_tag": "ai"
+    }
+  ],
+  "narration_script": "Nvidia’s CEO Jensen Huang faced aggressive Senate questioning this week about alleged chip diversion to China, his lobbying and political ties, and an undisclosed relationship with a former Megaspeed executive; the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not appear on December 17. Nvidia told senators it will add compliance and intelligence roles, a board oversight committee, enhanced security measures, and Fleet Intelligence tracking. At AWS re:Invent, AWS and Anthropic announced Claude can now run on-premises through AWS AI Factories and Bedrock, with Nitro v7 isolation to prevent AWS or Anthropic from accessing prompts, outputs, or file uploads. The announcement includes Claude Managed Agents for Bedrock and makes a proprietary Claude deployment possible inside customer data centers. On the open-model front, Hugging Face published Qwen/Qwen4-35B-A3B, a Qwen4-series 35B-parameter multimodal model with a native one-million-plus token context and detailed guides for fine-tuning, serving with vLLM or SGLang, batch inference, and quantizing to 4-bit. The model repo and HF Jobs examples make quantization and managed-job workflows the immediate integration steps. Cloudflare moved its Project Quantum Leap timeline up to complete a full post-quantum migration in 2027, citing recent AI-accelerated cryptographic risk analysis and a joint NSA, CISA, and Office of the National Cyber Director statement; Cloudflare plans to issue post-quantum Merkle Tree Certificates in Q1 2027 and to support post-quantum JWTs, TLS, and SSH by Q2 2027. Finally, Google released MedGemma 2 with two builds: a 26B server/local variant that activates 4 billion parameters per query and an E4B variant that runs offline on phones and laptops; both outperform Gemma 4 on the cited medical benchmarks, are distributed under Apache 2.0 plus Google’s Health AI Developer Foundations terms, and are available now on Hugging Face, Ollama, and Google Cloud. These stories converge on the operational questions engineers will face next: compliance and tracking for accelerator supply chains, on-prem and isolated model deployments, practical open-model tooling for long-context inference, a compressed timetable for post-quantum PKI, and licensed, offline-capable clinical models with developer-level regulatory responsibility."
+}
