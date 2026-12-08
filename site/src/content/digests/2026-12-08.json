@@ -1,0 +1,59 @@
+{
+  "title": "The Morning Build for December 8, 2026: Cohere's Transcribe 2, Inco AI Raises $45M, Tidal Purges 29M AI Tracks",
+  "intro": "Today’s stories converge on production-facing AI controls: Cohere open-sources Transcribe 2 and a 450M Nano for on-device ASR, startup Inco AI raises $45 million to run agent-driven inference optimizations, Tidal will remove 29 million fully AI-generated songs, and Google and Kaggle open a January course to operationalize agent evaluation. Each item affects how engineers choose open models, buy inference, and validate deployed agents.",
+  "meta_description": "Cohere releases Transcribe 2 and 2 Nano under Apache 2.0; Inco AI raises $45M for agent-driven inference; Tidal will delete 29M AI tracks; Google/Kaggle course Jan 25–29, 2027.",
+  "stories": [
+    {
+      "headline": "Cohere releases Transcribe 2 and 2 Nano as open-weight ASR models under Apache 2.0",
+      "what_happened": "Cohere published Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M parameters), released under Apache 2.0, and made weights and a Hugging Face Space available; Transcribe 2 tops the Hugging Face Open ASR Leaderboard and Transcribe 2 Nano matches or outperforms several proprietary APIs.",
+      "why_it_matters": "Engineers get an open-weight, conformer-based encoder-decoder ASR with word-level timestamps, automatic language detection, verbatim/clean modes, and a smaller 450M option for on-device or low-cost inference; leaderboard WERs demonstrate parity or lead versus other open and some closed models.",
+      "outlook": "Hugging Face Open ASR Leaderboard rankings and external benchmarks over the next weeks will show whether third-party evaluations reproduce Cohere’s reported WERs and timestamp accuracy.",
+      "source_urls": [
+        "https://cohere.com/blog/transcribe-2",
+        "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Inco AI raises $45 million to run agent-driven inference optimizations on dedicated servers",
+      "what_happened": "Inco AI closed a $45 million seed round led by B Capital, E14 and Tectonic to expand compute capacity and hiring; the company runs customer workloads on its servers and applies agent-based optimizations built from UC San Diego’s DFlash research and in-house improvements.",
+      "why_it_matters": "Customers can buy optimized inference as a service where Inco’s agents automate layer-to-token bottleneck analysis and speculative decoding-style techniques to reduce compute per task; this changes a procurement axis from raw GPU hours to platform-specific optimized throughput and token pricing.",
+      "outlook": "Inco’s near-term metric to watch is whether its claimed 4 trillion tokens served per day and the CEO’s reported month-over-month near-doubling revenue run rate translate into public usage or pricing signals as the company scales infrastructure after the funding round.",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      ],
+      "topic_tag": "startups"
+    },
+    {
+      "headline": "TechCrunch: Cohere’s Transcribe 2 adds timestamps, language detection and a 450M Nano for device deployments",
+      "what_happened": "TechCrunch reported Cohere’s Transcribe 2 reduces WER versus the prior release, adds word-level timestamps, automatic language detection, and ships a 450M-parameter Nano intended for consumer devices and constrained deployments.",
+      "why_it_matters": "This confirms that production features engineers commonly need for dictation and local inference, timestamps, language detection, and a under 1B model, are available in an Apache 2.0-weighted package, widening integration and deployment choices.",
+      "outlook": "Developer adoption signals to watch are downloads and community projects using the Nano weights on device forums and Hugging Face Spaces after the public release.",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      ],
+      "topic_tag": "ai"
+    },
+    {
+      "headline": "Tidal will remove an estimated 29 million tracks it judges to be 100 percent AI-generated starting December 9",
+      "what_happened": "Tidal announced it will begin removing every track it deems likely to be fully AI-generated, about 29 million tracks, with the removal process starting December 9 and expected to take a couple of weeks; in the prior three months roughly 43 percent of submitted tracks were flagged as wholly AI-generated.",
+      "why_it_matters": "Streaming catalogs and ingestion pipelines now face a policy-driven curation event that will alter available content and metadata at scale; engineers working on ingestion, detection, or recommendation should expect large-volume removals and label changes within Tidal’s catalog.",
+      "outlook": "December 9 is the operational start date for the sweep and the following two-week removal window is the concrete milestone that will show how quickly Tidal executes large-scale catalog deletions and how that changes served content.",
+      "source_urls": [
+        "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+      ],
+      "topic_tag": "big-tech"
+    },
+    {
+      "headline": "Google and Kaggle open a free 5-day AI Evaluation Intensive, January 25–29, 2027",
+      "what_happened": "Google and Kaggle announced a no-cost 5-Day AI Evaluation Intensive running January 25 to 29, 2027, pairing whitepapers, podcasts, codelabs, case-study Kaggle benchmarks and livestreams to teach how to build repeatable agent evaluation workflows.",
+      "why_it_matters": "The course provides a platform-neutral, hands-on path to move teams from informal checks to structured, benchmark-driven evals for agents, including codelabs that map to public Kaggle benchmarks engineers can reuse for validation.",
+      "outlook": "January 25–29, 2027 is the scheduled course window and will be the first public milestone to see Google’s recommended eval patterns and codelabs mapped to Kaggle benchmarks.",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      ],
+      "topic_tag": "dev-tools"
+    }
+  ],
+  "narration_script": "Cohere released Transcribe 2 and Transcribe 2 Nano and published weights under Apache 2.0. Transcribe 2 is a 2 billion parameter conformer encoder-decoder that tops the Hugging Face Open ASR leaderboard in the company’s tests and adds word-level timestamps, automatic language detection and verbatim and clean modes. The Nano model is 450 million parameters and is positioned for on-device and low-cost inference. Cohere published benchmark WER numbers across English and multiple languages and made a Hugging Face Space available for direct testing. Next concrete data to watch will be public leaderboard and third-party benchmark reproductions in the weeks after the release. In startup news, Inco AI closed a $45 million seed round led by B Capital, E14 and Tectonic to expand compute capacity and hiring. Inco runs customer workloads on its servers and applies agent-based optimization techniques that build on DFlash research to reduce compute per task and speed speculative decoding. The company says it serves about 4 trillion tokens a day and that its revenue run rate has nearly doubled month over month since August; the funding is earmarked for capacity and engineering hires. The near-term signal to observe is whether Inco’s token volume and pricing patterns scale as it provisions more infrastructure. TechCrunch also covered Cohere’s Transcribe 2 launch, highlighting the Nano 450M model for devices and the added timestamps and language detection. Tidal announced it will remove roughly 29 million tracks it judges to be 100 percent AI-generated, starting December 9, with the removal expected to take a couple of weeks. Tidal reported that in the prior three months about 43 percent of submitted tracks were flagged as wholly AI-generated. Engineers working on catalog ingestion or recommendation should expect large-scale label and content changes beginning on December 9. Finally, Google and Kaggle opened registration for a free 5-Day AI Evaluation Intensive scheduled for January 25 to 29, 2027. The course pairs whitepapers, podcasts, codelabs and livestreams and maps directly to public Kaggle benchmarks so teams can build repeatable evals for shipped agents; the January 25–29 window is the explicit milestone for the program."
+}
